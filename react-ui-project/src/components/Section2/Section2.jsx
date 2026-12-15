@@ -1,7 +1,9 @@
+import Clickbtn from "./Clickbtn"
+
 const Section2 = () => {
   return (
-    <div>
-      Section2
+    <div className='h-screen w-full'>
+      <Clickbtn />
     </div>
   )
 }
